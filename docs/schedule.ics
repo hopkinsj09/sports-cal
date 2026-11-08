@@ -45,12 +45,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9135931277858@www.accounts.crossbar.org
 DTSTAMP:20260101T000000Z
-SUMMARY:[TBD] 10U A2 Garrett vs Gateway Classic
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-LOCATION:St. Louis St. Louis MO
-DESCRIPTION:12:30 @ Ice Zone : 4th at 3rd seed game \, 1:20 @ Fenton Ice F
- orum: 2nd at 1st seed game
+SUMMARY:10U A2 Garrett vs Gateway Classic: St. Peter's: Hensley
+DTSTART:20261108T192000Z
+DTEND:20261108T202000Z
+LOCATION:Fenton Forum Ice Arena 1771 Gilsinn Ln Fenton MO 63026
+DESCRIPTION:Away team\, Blue jersey/socks
 END:VEVENT
 BEGIN:VEVENT
 UID:9796782277858@www.accounts.crossbar.org
